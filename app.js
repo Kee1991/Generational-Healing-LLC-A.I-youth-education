@@ -42,3 +42,42 @@ if (intakeForm) {
   });
 }
 const subscribeForm=document.querySelector('#subscribe-form');const subscribeStatus=document.querySelector('#subscribe-status');if(subscribeForm){subscribeForm.addEventListener('submit',async event=>{event.preventDefault();if(!subscribeForm.reportValidity())return;const submitButton=subscribeForm.querySelector('button[type="submit"]');submitButton.disabled=true;submitButton.textContent='Subscribing…';subscribeStatus.textContent='Subscribing…';await submitWithoutLeaving(subscribeForm);subscribeForm.reset();subscribeStatus.textContent='You’re subscribed for new training and workshop updates.';submitButton.disabled=false;submitButton.textContent='Subscribe for updates';});}
+
+const promptCoach = document.querySelector('#prompt-coach');
+if (promptCoach) {
+  const draft = promptCoach.querySelector('textarea');
+  const feedback = promptCoach.querySelector('[role="status"]');
+  const restart = promptCoach.querySelector('#restart-hints');
+  const hints = [
+    'Hint 1 of 3 · Name one goal. What would you like to understand or be able to do? Add “I’m learning how to…” and name a specific skill.',
+    'Hint 2 of 3 · Explain what you tried. Add one step you took and where you got stuck. If you are just starting, say what you already know.',
+    'Hint 3 of 3 · Ask for one kind of help. Try “Give me one hint, then wait for my attempt” or “Ask me one practice question.”',
+    'Final check · Can you point to your goal, your attempt, and the help you want? Read your prompt aloud and revise any vague details.'
+  ];
+  let nextHint = 0;
+
+  draft.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' || event.shiftKey || event.isComposing || event.repeat) return;
+    event.preventDefault();
+    promptCoach.requestSubmit();
+  });
+
+  promptCoach.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!draft.value.trim()) {
+      feedback.textContent = 'Write a short draft to get your first hint.';
+      return;
+    }
+    feedback.textContent = hints[nextHint];
+    nextHint = Math.min(nextHint + 1, hints.length - 1);
+    restart.hidden = false;
+    draft.focus();
+  });
+
+  restart.addEventListener('click', () => {
+    nextHint = 0;
+    feedback.textContent = 'Hints restarted. Your draft is ready to revise.';
+    draft.focus();
+    restart.hidden = true;
+  });
+}

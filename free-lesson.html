@@ -15,8 +15,14 @@
     <section class="prompt-practice" id="prompt-practice" aria-labelledby="prompt-title">
       <h2 id="prompt-title">Ask A.I. for a hint</h2>
       <p>Build a prompt in three parts: your goal, what you tried, and the kind of help you want.</p>
-      <label for="practice-prompt"><strong>Try it.</strong> Rewrite “Help me with fractions” using all three parts.</label>
-      <textarea id="practice-prompt" rows="4" placeholder="My goal is… I tried… Please help me by…"></textarea>
+      <form id="prompt-coach">
+        <label for="practice-prompt"><strong>Try it.</strong> Rewrite “Help me with fractions” or choose your own topic.</label>
+        <p id="prompt-keys">Press Enter for a hint. Use Shift + Enter for a new line.</p>
+        <textarea id="practice-prompt" rows="4" required aria-describedby="prompt-keys" placeholder="My goal is… I tried… Please help me by…"></textarea>
+        <button class="button" type="submit">Get a hint</button>
+        <button type="button" id="restart-hints" hidden>Restart hints</button>
+        <p id="prompt-feedback" role="status" aria-atomic="true"></p>
+      </form>
       <details><summary>Compare with a sample prompt</summary><p>“I’m adding fractions with different denominators. I found a common denominator. Give me one hint and let me try the next step.”</p></details>
       <details><summary>Quick check: What makes that prompt useful?</summary><p>It names the skill, shows what the learner already tried, and asks for a hint so the learner can finish the work.</p></details>
       <p><strong>Own your own work. Human first, A.I. after.</strong></p>
