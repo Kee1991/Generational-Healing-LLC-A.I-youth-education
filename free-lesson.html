@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Interactive AI literacy workshops for youth and the adults who support them.">
   <title>Free A.I. sample lesson | Generational Healing LLC</title>
-  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="video.css"><link rel="stylesheet" href="form.css"><script src="app.js?v=prompt-coach-1" defer></script>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="video.css"><link rel="stylesheet" href="form.css"><script src="app.js?v=prompt-coach-2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -17,10 +17,11 @@
       <p>Build a prompt in three parts: your goal, what you tried, and the kind of help you want.</p>
       <form id="prompt-coach">
         <label for="practice-prompt"><strong>Try it.</strong> Rewrite “Help me with fractions” or choose your own topic.</label>
-        <p id="prompt-keys">Press Enter for a hint. Use Shift + Enter for a new line.</p>
-        <textarea id="practice-prompt" rows="4" required aria-describedby="prompt-keys" placeholder="My goal is… I tried… Please help me by…"></textarea>
+        <p id="prompt-keys">Press Enter for a hint. Use Shift + Enter for a new line. Supported desktop browsers may download an on-device model the first time. Use fictional details while practicing.</p>
+        <textarea id="practice-prompt" rows="4" maxlength="1500" required aria-describedby="prompt-keys" placeholder="My goal is… I tried… Please help me by…"></textarea>
         <button class="button" type="submit">Get a hint</button>
         <button type="button" id="restart-hints" hidden>Restart hints</button>
+        <p id="coach-status" role="status"></p>
         <p id="prompt-feedback" role="status" aria-atomic="true"></p>
       </form>
       <details><summary>Compare with a sample prompt</summary><p>“I’m adding fractions with different denominators. I found a common denominator. Give me one hint and let me try the next step.”</p></details>
