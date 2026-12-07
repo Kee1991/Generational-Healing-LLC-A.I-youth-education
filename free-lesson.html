@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Interactive AI literacy workshops for youth and the adults who support them.">
   <title>Free A.I. sample lesson | Generational Healing LLC</title>
-  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="video.css"><link rel="stylesheet" href="form.css"><script src="app.js?v=prompt-coach-3" defer></script>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="video.css"><link rel="stylesheet" href="form.css"><script src="app.js?v=prompt-coach-5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -12,6 +12,7 @@
   <main id="main">
     <aside class="course-enrollment" aria-label="Online course enrollment"><div><strong>Pause Before You Post: Responsible A.I.</strong><span>Self-paced high school course · $49 individual and family access</span></div><a href="https://payhip.com/b/0RZvw">Enroll in the A.I. course</a></aside>
     <section class="videos" id="videos"><h1>Free A.I. sample lesson</h1><p class="video-intro">Watch the scenario, then practice making a responsible choice.</p><div class="video-feature" id="approved-video"><video id="responsible-ai-video" playsinline controls preload="metadata" aria-label="Responsible A.I. Use scenario demonstration"><source src="assets/responsible-ai-use.mp4" type="video/mp4">Your browser does not support embedded video.</video><div class="video-feature-copy"><p class="eyebrow">Free scenario demonstration</p><h3>Responsible A.I. Use</h3><p>After watching, pick a moment when someone could pause. Which P.O.S.T. step would you use first, and what would you do next?</p></div></div></section>
+    <section id="post" aria-labelledby="post-title"><h2 id="post-title">What does P.O.S.T. mean?</h2><ul><li><strong>P — Protect privacy.</strong> Keep private details to yourself and ask permission before using someone’s image, voice, or work.</li><li><strong>O — Own your own work: Human first, A.I. after.</strong> Start with your ideas. Ask for a hint or feedback, follow the assignment rules, and credit help when required.</li><li><strong>S — Source-check.</strong> Check important claims with a reliable source.</li><li><strong>T — Think about who could be affected.</strong> Consider the effects before sharing or acting. Ask a trusted adult for help when someone could be harmed.</li></ul></section>
     <section class="prompt-practice" id="prompt-practice" aria-labelledby="prompt-title">
       <h2 id="prompt-title">Ask A.I. for a hint</h2>
       <p>Build a prompt in three parts: your goal, what you tried, and the kind of help you want.</p>
@@ -19,6 +20,7 @@
         <label for="practice-prompt"><strong>Try it.</strong> Rewrite “Help me with fractions” or choose your own topic.</label>
         <p id="prompt-keys">Press Enter for a hint. Use Shift + Enter for a new line. Supported desktop browsers may download an on-device model the first time. Use fictional details while practicing.</p>
         <textarea id="practice-prompt" rows="4" maxlength="1500" required aria-describedby="prompt-keys" placeholder="My goal is… I tried… Please help me by…"></textarea>
+        <label id="hosted-coach-notice" hidden><input type="checkbox"> Use the hosted A.I. coach. Your current draft is sent to the model provider when you request a hint. Use fictional details.</label>
         <button class="button" type="submit">Get a hint</button>
         <button type="button" id="restart-hints" hidden>Restart hints</button>
         <p id="coach-status" role="status"></p>
