@@ -46,7 +46,7 @@ const subscribeForm=document.querySelector('#subscribe-form');const subscribeSta
 const promptCoach = document.querySelector('#prompt-coach');
 if (promptCoach) {
   const draft = promptCoach.querySelector('textarea');
-  const feedback = promptCoach.querySelector('[role="status"]');
+  const feedback = promptCoach.querySelector('#prompt-feedback');
   const restart = promptCoach.querySelector('#restart-hints');
   const hints = [
     'Hint 1 of 3 · Name one goal. What would you like to understand or be able to do? Add “I’m learning how to…” and name a specific skill.',
