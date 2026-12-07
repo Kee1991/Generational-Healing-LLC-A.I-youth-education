@@ -2,3 +2,14 @@
 .community-access{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.5rem,5vw,4rem);margin-top:2.5rem;padding:clamp(1.5rem,4vw,3rem);background:var(--wine2);color:#fff}.community-access .eyebrow{color:#d5eaff}.community-access h3{font:700 clamp(1.6rem,3vw,2.4rem) Georgia;margin:.3rem 0 1rem}.community-rates{display:grid;gap:.75rem}.community-rates p{margin:0;padding:1rem;background:#fff;color:var(--ink);border-left:6px solid #a8d5ff}.community-rates strong,.community-rates span{display:block}.community-rates span{color:var(--wine);font-weight:800;margin-top:.2rem}.community-rates .button{margin-top:.5rem;text-align:center;background:#fff;color:var(--wine)}@media(max-width:800px){.community-access{grid-template-columns:1fr}}
 .course-offer-section{background:#eef5fb}.course-offer{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.5rem,5vw,4rem);padding:clamp(1.5rem,4vw,3rem);background:#fff;border-top:6px solid var(--wine)}.course-offer h2{font-size:clamp(1.8rem,3vw,2.8rem);margin-bottom:1rem}.course-offer strong{color:var(--wine)}@media(max-width:900px){.course-offer{grid-template-columns:1fr}}
 .course-enrollment{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1rem clamp(1rem,5vw,5rem);background:#eef5fb;color:#171717;border-bottom:1px solid #c5d7e7}.course-enrollment strong,.course-enrollment span{display:block}.course-enrollment a{display:inline-block;background:#005ea2;color:#fff;padding:.65rem 1rem;font-weight:700;text-decoration:none}.course-enrollment a:hover{text-decoration:underline}.course-enrollment a:focus-visible{outline:3px solid #171717;outline-offset:3px}
+
+#youth-lessons, #prompt-practice { scroll-margin-top: 5.5rem; }
+.lesson-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; }
+.lesson-cards article { padding: 1.25rem; border: 1px solid var(--line); border-top: 5px solid var(--wine); border-radius: .5rem; background: #fff; }
+.lesson-cards h3 { margin: .5rem 0; }
+.lesson-cards a, .prompt-practice a { color: var(--wine); font-weight: 700; }
+.prompt-practice { background: #eef5fb; }
+.prompt-practice label, .prompt-practice textarea { display: block; max-width: 44rem; }
+.prompt-practice textarea { width: 100%; margin: .75rem 0 1.25rem; padding: .75rem; border: 1px solid var(--muted); border-radius: .25rem; font: inherit; resize: vertical; }
+.prompt-practice details { max-width: 44rem; padding: .75rem 0; border-top: 1px solid var(--line); }
+.prompt-practice summary { cursor: pointer; font-weight: 700; }
